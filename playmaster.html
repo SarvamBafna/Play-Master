@@ -1,0 +1,304 @@
+<html>
+
+<head>
+   <title>Play Master</title>
+</head>
+<style>
+   .navbar {
+      background-color: navy;
+      position: sticky;
+      z-index: 100;
+      color: aliceblue;
+      top: 0;
+
+   }
+
+   .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+   }
+
+   .search {
+      flex-grow: 1;
+      max-width: 600px;
+      display: flex;
+      margin: 0 20px;
+   }
+
+   .navlinks {
+      display: flex;
+      justify-content: space-around;
+   }
+
+   .navitems {
+      margin: 0px 10px;
+      padding: 5px 10px;
+      color: white;
+   }
+
+   .navitems a {
+      color: white;
+   }
+
+   .pack {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 20px;
+   }
+
+   .stf {
+      border-radius: 30px;
+      border: 5px solid black;
+      padding: 30px;
+      background-color: aliceblue;
+
+   }
+
+   .img {
+      height: 180px;
+      margin-bottom: 20px;
+   }
+
+   .img img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+   }
+
+   .add {
+      gap: 10px;
+      color: yellow;
+   }
+
+   .price {
+      font-style: italic;
+      color: rgb(0, 0, 0);
+      font-weight: bold;
+      text-align: center;
+
+   }
+
+   .title {
+      font-style: italic;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      color: blue;
+      overflow: hidden;
+      text-align: center;
+      line-height: 1.5;
+   }
+
+   .footer {
+      background-color: #0077ff7e;
+      color: aliceblue;
+      font-size: 25px;
+      box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+      box-shadow: -10px -10px 10px rgba(0, 0, 0, 0.3);
+      border-radius: 30px;
+      padding: 20px;
+   }
+
+   .content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   }
+
+   @media(max-width:768px) {
+      .header {
+         flex-direction: column;
+      }
+
+      .search {
+         width: 100%;
+         margin: 20px 0;
+      }
+
+      .navlinks {
+         margin-top: 10px;
+         flex-wrap: wrap;
+         justify-content: center;
+      }
+      .footer{
+         font-size:18px;
+      }
+   }
+</style>
+
+<body
+   style="background: linear-gradient(to bottom,rgb(100, 0, 55),red,orange,yellow,rgb(31, 218, 31),blue,rgba(171, 0, 250,1));;">
+   <div class="page">
+      <div class="navbar">
+         <div class="header">
+            <div class="logo">
+               <img src="https://placehold.co/150x40" />
+            </div>
+            <div class="search">
+               <input type="text" placeholder="Search here" style="width: 500px">
+               <button><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                     class="bi bi-search" viewBox="0 0 16 16">
+                     <path
+                        d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" />
+                  </svg></button>
+            </div>
+            <div class="navlinks">
+               <div class="navitems">
+                  <a href="https://www.fortnite.com/competitive/">FNCS</a>
+               </div>
+               <div class="navitems">
+                  Wish List
+               </div>
+               <div class="navitems">
+                  Deals
+               </div>
+               <div class="navitems">
+                  Country
+               </div>
+               <div class="navitems">
+                  <button>Cart <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-cart" viewBox="0 0 16 16">
+                        <path
+                           d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+                     </svg></button>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div class="stuff">
+         <h2 style="color:white">Packs</h2>
+         <div class="pack">
+            <div class="stf">
+               <div class="img"><img src="https://placehold.co/200x180" /></div>
+               <h3 class="title">Flow pack of 5</h3>
+               <div class="price">-/₹79</div>
+               <div class="add"> <button class="addcart">Add To Cart</button><button class="wish"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-heart" viewBox="0 0 16 16">
+                        <path
+                           d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15" />
+                     </svg></button></div>
+            </div>
+
+
+            <div class="stf">
+               <div class="img"><img src="https://placehold.co/200x180" /></div>
+               <h3 class="title">Flow pack of 7</h3>
+               <div class="price">-/₹89</div>
+               <div class="add"> <button class="addcart">Add To Cart</button><button class="wish"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-heart" viewBox="0 0 16 16">
+                        <path
+                           d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15" />
+                     </svg></button></div>
+            </div>
+
+            <div class="stf">
+               <div class="img"><img src="https://placehold.co/200x180" /></div>
+               <h3 class="title">Flow pack of 10</h3>
+               <div class="price">-/₹99</div>
+               <div class="add"> <button class="addcart">Add To Cart</button><button class="wish"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-heart" viewBox="0 0 16 16">
+                        <path
+                           d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15" />
+                     </svg></button></div>
+            </div>
+
+            <div class="stf">
+               <div class="img"><img src="https://placehold.co/200x180" /></div>
+               <h3 class="title">Flow pack of 10</h3>
+               <div class="price">-/₹99</div>
+               <div class="add"> <button class="addcart">Add To Cart</button><button class="wish"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-heart" viewBox="0 0 16 16">
+                        <path
+                           d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15" />
+                     </svg></button></div>
+            </div>
+
+            <div class="stf">
+               <div class="img"><img src="https://placehold.co/200x180" /></div>
+               <h3 class="title">Flow pack of 10</h3>
+               <div class="price">-/₹99</div>
+               <div class="add"> <button class="addcart">Add To Cart</button><button class="wish"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        class="bi bi-heart" viewBox="0 0 16 16">
+                        <path
+                           d="m8 2.748-.717-.737C5.6.281 2.514.878 1.4 3.053c-.523 1.023-.641 2.5.314 4.385.92 1.815 2.834 3.989 6.286 6.357 3.452-2.368 5.365-4.542 6.286-6.357.955-1.886.838-3.362.314-4.385C13.486.878 10.4.28 8.717 2.01zM8 15C-7.333 4.868 3.279-3.04 7.824 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C12.72-3.042 23.333 4.867 8 15" />
+                     </svg></button></div>
+            </div>
+         </div>
+         <br>
+
+         <br>
+      </div>
+      <div class="footer">
+         <div class="content">
+            <div class="footer-column">
+               <h3>Collabs</h3>
+               <ul>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Festival</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+               </ul>
+            </div>
+            <div class="footer-column">
+               <h3>Information</h3>
+               <ul>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Festival</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+               </ul>
+            </div>
+            <div class="footer-column">
+               <h3>Founder</h3>
+               <ul>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Festival</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+               </ul>
+            </div>
+            <div class="footer-column">
+               <h3>Collabs</h3>
+               <ul>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Festival</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+               </ul>
+            </div>
+            <div class="footer-column">
+               <h3>Collabs</h3>
+               <ul>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Festival</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+                  <li>FORTNITE-Star Wars</li>
+               </ul>
+            </div>
+         </div>
+         <div class="footer-copyright">
+            <p style="text-align: center;">&copy; 2025-All Rights Reserved</p>
+         </div>
+      </div>
+   </div>
+</body>
+
+</html>
